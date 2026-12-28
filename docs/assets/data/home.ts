@@ -1,7 +1,7 @@
 export const data = {
   topBanner:{
     imgSrc :"./assets/images/logoAndBanner/banner.jpeg",
-    imgSrc2:"./assets/images/logoAndBanner/GRACE_Banner.png",
+    imgSrc2:"./assets/images/logoAndBanner/ThESys flyer.png",
   },
   about: {
     info: "We are the Geodesy for Earth system science (GESS) research Group at Interdisciplinary Centre for Water Research (ICWaR) at the Indian Institute of Science (IISc). Our group is interested in using Earth observation data for monitoring and understanding the changes in the Earth system. Our core expertise is in processing and using geodetic datasets, such as GRACE, GNSS and altimetry, in tandem with other Earth observation datasets/models for mapping various surface processes that are related to climate change and human activities.",
@@ -37,6 +37,11 @@ export const data = {
       name: "Manmit",
       role: "Postdoctoral Researcher",
       imageSrc: "./assets/images/team/ManmitKumarSingh.webp"
+    },
+    {
+      name: "Debankana",
+      role: "Research Associate",
+      imageSrc: "./assets/images/team/Dr.Debankana_Bhattacharjee.webp"
     },
     {
       name: "Vivek",
@@ -87,16 +92,6 @@ export const data = {
       name: "Amiya",
       role: "Joint PhD Student",
       imageSrc: "./assets/images/team/AmiyaKumarSur.webp"
-    },
-    {
-      name: "Lipika",
-      role: "Project Associate",
-      imageSrc: "./assets/images/team/Lipika_Dutta.webp"
-    },
-    {
-      name: "Kritagya",
-      role: "Program Assistant",
-      imageSrc: "./assets/images/team/Kritagya_Tomar.webp"
     }
   ],
   latestPublication: {

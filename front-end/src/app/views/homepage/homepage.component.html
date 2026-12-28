@@ -9,18 +9,37 @@
   </div>
 
   <div class="col-12 col-lg-6 d-flex justify-content-center">
-    <div id="topBannerCarousel" class="carousel slide" data-bs-ride="carousel">
-      <div class="carousel-inner">
+  <div id="topBannerCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
 
-        <div class="carousel-item active">
-          <img [src]="homeData.topBanner.imgSrc" class="d-block w-100 homepage-image" alt="Banner Image 1">
-        </div>
-
+      <div class="carousel-item active">
+        <img [src]="homeData.topBanner.imgSrc" class="d-block w-100 homepage-image" alt="Banner Image 1">
       </div>
+
+      <div class="carousel-item">
+        <img [src]="homeData.topBanner.imgSrc2" class="d-block w-100 homepage-image" alt="Thermodynamics of the Earth System Flyer">
+      </div>
+
     </div>
+
+    <!-- Optional prev/next controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#topBannerCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#topBannerCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
   </div>
 </div>
-
+<div class="custom-scroll-container bg-white text-danger font-poppins py-2">
+  <div class="custom-scroll-content">
+    <a href="assets/ThESys flyer.pdf" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">
+      <strong>Workshop &amp; Short Course:</strong> Thermodynamics of the Earth System: Foundations and Applications to India (21-23 April 2027). Last date to apply: 20 January 2027. <u>Click here for details.</u>
+    </a>
+  </div>
+</div>
 <div class="w-100 d-flex justify-content-center">
   <div class="container-flex m-lg-5 m-2 p-4" style="background-color: rgba(16,22,55);border-radius: 20px;">
     <div class="row ">

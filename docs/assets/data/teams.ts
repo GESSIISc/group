@@ -51,6 +51,13 @@ export const currentTeam: TeamMember[] = [
     email: "manmitk@IISc.ac.in"
   },
   {
+    designation: "Research Associate",
+    name: "Debankana Bhattacharjee",
+    bio: "Hi! I'm a Postdoctoral Research Associate at ICWaR, IISc, since October 2026. I did my PhD in Water Resources Engineering at IIT Delhi as a Prime Minister's Research Fellow (PMRF), working on what happens when extremes don't come alone, and how these compound extremes are changing over India, using causal inference and interpretable machine learning to understand not just what happens, but why. In this group, I work on the VIEW project, which brings local and in-situ knowledge into global water reanalysis to improve estimates of water storage and fluxes. My current work starts from a deceptively simple question: at what scale do we need to see a process to understand it? I'm building a causal, multi-scale framework that tracks which cause-and-effect links in the water cycle hold up, and which disappear, as we zoom out in space and time. The aim is to work out where and at what resolution each process really needs to be modelled. My research interests include stochastic hydrology, climate extremes, their impacts, and modeling. Outside work, you'll find me singing on my ukulele, enjoying a movie, traveling, or lost in a really good novel.",
+    imageSrc: "./assets/images/team/Dr.Debankana_Bhattacharjee.webp",
+    email: "debankanab@IISc.ac.in"
+  },
+  {
     designation: "PhD Student",
     name: "Vivek Yadav",
     bio: "Hello, I am a PhD student in the GESS group at ICWaR, IISc. I am from the Ghazipur district of eastern Uttar Pradesh. I completed my bachelor’s in civil engineering from BIET, Jhansi. In my B. Tech project I designed a Raw Water Treatment Plant for the Institute. As a seminar project, I looked into the impacts of Farakka Barrage & Institutional decisions on annual flooding in the Bihar state. Besides, I like reading non-fiction books and all outdoor sports. My research interests are Hydro-Climatology, Hydrology, and Remote Sensing.",
@@ -95,7 +102,7 @@ export const currentTeam: TeamMember[] = [
   {
     designation: "PhD Student",
     name: "Alok Kumar",
-    bio: "Hi Everyone, I am a passionate researcher with a Master’s degree (MSc.) in Environmental Science from Jawaharlal Nehru University, New Delhi. I have worked on a year-long dissertation project where I tried to study 'Nature-based Solutions, such as Urban Green Spaces for Mitigating Air Pollution and Understanding How Plants Tolerate Abiotic Stressors'. Parallel to this, I developed a keen interest in Earth System Sciences during my MSc degree. Hence, I joined ICWaR in August 2025 to explore the hidden associations of Major Water Resources with Other Components of the Earth system. Apart from academic enthusiasm, I love to write poems, satires and some stories.",
+    bio: "Sea level does not change evenly across the globe, and my research asks why. As a PhD researcher in the Satellite Geodesy Laboratory at IISc Bengaluru, I study how mass lost from ice sheets and glaciers, together with changes in terrestrial water storage, imprints itself on regional sea level through its fingerprints. A central thread of my work is connecting ice dynamics to these fingerprints, so that where and how fast ice changes can be traced into the spatial variability of regional sea level, and into closing the sea level budget. I came to geodesy from environmental science and field ecophysiology, bringing observational experience alongside satellite geodesy, hydrological modelling and machine learning. Research keywords: Sea level fingerprints, Drivers of sea level variability, Ice-sheet and  Sea-level System Modelling.",
     imageSrc: "./assets/images/team/AlokKumar.webp",
     email: "alokk@IISc.ac.in"
   },
@@ -119,23 +126,23 @@ export const currentTeam: TeamMember[] = [
     bio: "Hi, I am a Joint PhD student at the Interdisciplinary Centre for Water Research (ICWaR), IISc and the University of Manchester, UK. I completed my bachelor’s degree in Computer Science and Engineering, followed by an MSc in Data Science (Environmental Analytics) from the University of Leeds as a Chevening Scholar. During my master’s dissertation, I worked on groundwater level forecasting in the Memphis Aquifer using deep learning models to understand groundwater dynamics and the influence of hydroclimatic variables on water table fluctuations. My PhD research focuses on the intersection of machine learning and climate science, particularly developing physics-informed AI for hydrological and land surface models. Currently, I am exploring simplified representations of irrigation parameterization within Earth System Models, to reduce resulting biases in energy-water fluxes and improve predictive modelling for sustainable water resource management. My broader research interests include understanding hydro-climatology,  Earth system processes and data-driven policy making. Outside academics, I enjoy hiking and community outreach activities related to climate awareness and education for marginalised communities.",
     imageSrc: "./assets/images/team/AmiyaKumarSur.webp",
     email: "amiyakumars@IISc.ac.in"
-  },
-  {
-    designation: "Project Associate",
-    name: "Lipika Dutta",
-    bio: "I am a Project Associate at the Interdisciplinary Centre for Water Research (ICWaR), IISc Bengaluru, where I work on glacier–lake interactions through the IGLOO-IWR project. My current work involves the SHAKTI model within the Ice Sheet System Model (ISSM) framework and Delta-K interferometry for snow water retrieval. My broader interest lies in polar regions and understanding how ice systems respond to a changing climate through the lens of microwave remote sensing. My academic background spans a B.Sc. and M.Sc. in Geography from Presidency University, Kolkata, and a Post-Graduate Diploma in Remote Sensing and GIS from IIRS–ISRO, Dehradun. During my PG Diploma. Outside research, I enjoy reading and traveling.",
-    imageSrc: "./assets/images/team/Lipika_Dutta.webp",
-    email: "lipikad@IISc.ac.in"
-  },
-  {
-    designation: "Program Assistant",
-    name: "Kritagya Kumar Singh Tomar",
-    bio: "I am a Program Assistant at the ICWaR at the Indian Institute of Science, where I work on linked problems in hydrology and cryosphere science. I completed a BA (Honours) in Geography from Banaras Hindu University in 2023, followed by an MA in Geography with a specialization in Hydrology from the University of Mumbai in 2025. My master’s work applied the Water Accounting Plus framework to basin-scale hydrology to understand flow partitioning, evapotranspiration, and water use for decision-relevant assessment. This led to my role at the Centre for Public Policy at the Indian Institute of Management Bengaluru, where I used transformer-based models to study environmental behavior and climate-linked decisions. I now work on the ISRO-funded IGLOO-IHR project, which examines glacier-lake interactions and GLOF risk in the Indian Himalayan region, with a focus on subglacial hydrology and its control on ice flow, including large glacier systems in Antarctica and the Himalaya. My research connects glaciology, hydrology, and computational modeling, with a focus on transforming sparse observations into interpretable structures and moving from pixels to processes in complex Earth systems.",
-    imageSrc: "./assets/images/team/Kritagya_Tomar.webp",
-    email: "kritagyat@IISc.ac.in"
   }
 ];
 export const alumni: TeamMember[] = [
+  {
+    designation: "Program Assistant",
+    duration: "(January 2026 - October 2026)",
+    name: "Kritagya Kumar Singh Tomar",
+    bio: "Kritagya worked as a Program Assistant in the GESS group at ICWaR on the ISRO-funded IGLOO-IHR project. His work focused on glacier-lake interactions, GLOF risk in the Indian Himalayan region, and subglacial hydrology and its control on ice flow across glacier systems in the Himalaya and Antarctica.",
+    imageSrc: "./assets/images/team/Kritagya_Tomar.webp",
+  },
+  {
+    designation: "Project Associate",
+    duration: "(January 2026 - September 2026)",
+    name: "Lipika Dutta",
+    bio: "Lipika worked as a Project Associate in the GESS group at ICWaR on the IGLOO-IWR project. Her work focused on glacier-lake interactions using the SHAKTI model within the Ice Sheet System Model (ISSM) framework, along with Delta-K interferometry for snow water retrieval and microwave remote sensing of ice systems.",
+    imageSrc: "./assets/images/team/Lipika_Dutta.webp",
+  },
   {
     designation: "Junior Research Fellow",
     duration: "(July 2024 - August 2025)",
