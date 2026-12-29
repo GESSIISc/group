@@ -130,13 +130,20 @@ export const data = {
   }
 ],
   conferences: [
-    {
-      "title": "Suryawanshi, M. R., Satish Kumar, K., Shaw, B., Varadaganahalli Anandagowda, C., Sukumaran, V., Kochar, A., Sekhar, M., Goswami, S., Chander, S., Nikam, B. R., Dasika, N. K., and Vishwakarma, B. D.: Dynamic specific yield explains accelerated groundwater loss, EGU General Assembly 2026, Vienna, Austria, 3–8 May 2026, EGU26-11629, https://doi.org/10.5194/egusphere-egu26-11629, 2026.",
-      "link": "https://doi.org/10.5194/egusphere-egu26-11629"
-    },
-    {
-      "title": "V A, C. and Vishwakarma, B. D.: Understanding the errors in ocean tide models for improved GRACE gravity field recovery, EGU General Assembly 2026, Vienna, Austria, 3–8 May 2026, EGU26-412, https://doi.org/10.5194/egusphere-egu26-412, 2026.",
-      "link": "https://doi.org/10.5194/egusphere-egu26-412"
-    }
+  {
+    "title": "CV, Anandagowda and Vishwakarma, B. D.: Assessing Ocean Tide Model Errors and Their Implications for Satellite Gravity Field Recovery, GGHS Symposium 2026, New Delhi, India, 11–14 Oct 2026.",
+  },
+  {
+    "title": "CV, Anandagowda and Vishwakarma, B. D.: Characterizing Errors in Ocean Tide Models for Improved Satellite Gravity Field Recovery, TIGER Symposium in Geodesy 2026, Gavle, Sweden, 28 Sept–1 Oct 2026.",
+    "link": "https://geodesy.science/repo/file/263/02_Anandagowda_Tidal-and-non-tidal-loading_poster.pdf"
+  },
+  {
+    "title": "Suryawanshi, M. R., Satish Kumar, K., Shaw, B., Varadaganahalli Anandagowda, C., Sukumaran, V., Kochar, A., Sekhar, M., Goswami, S., Chander, S., Nikam, B. R., Dasika, N. K., and Vishwakarma, B. D.: Dynamic specific yield explains accelerated groundwater loss, EGU General Assembly 2026, Vienna, Austria, 3–8 May 2026, EGU26-11629, https://doi.org/10.5194/egusphere-egu26-11629, 2026.",
+    "link": "https://doi.org/10.5194/egusphere-egu26-11629"
+  },
+  {
+    "title": "V A, C. and Vishwakarma, B. D.: Understanding the errors in ocean tide models for improved GRACE gravity field recovery, EGU General Assembly 2026, Vienna, Austria, 3–8 May 2026, EGU26-412, https://doi.org/10.5194/egusphere-egu26-412, 2026.",
+    "link": "https://doi.org/10.5194/egusphere-egu26-412"
+  }
 ]
 }

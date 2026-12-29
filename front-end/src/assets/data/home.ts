@@ -103,6 +103,11 @@ export const data = {
   },
   groupNews: [
     {
+      title: "Sept, 2026: Mr. Chethan V A received International Association of Geodesy (IAG) travel grant to attend the TIGER Symposium in Gävle, Sweden",
+      details: null,
+      image: null
+    },
+    {
       title: "May, 2026: Presenting our research work at European Geosciences Union General Assembly 2026 at Vienna, Austria.",
       details: `Presenting our research work at European Geosciences Union General Assembly 2026 at Vienna, Austria.`,
       image: "assets/images/News/Research_Presentation_EGU_2026.webp"
